@@ -1,0 +1,6 @@
+{
+  "name": "Hotel Adlon Kempinski Berlin",
+  "description": "Bilingual (EN/DE) Telegram Mini Web App for Hotel Adlon Kempinski Berlin with full 13-section navigation, booking requests, GDPR cookie consent, and luxury photography.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
